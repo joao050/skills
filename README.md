@@ -1,3 +1,5 @@
+> **🚀 Google Antigravity Plugin Port:** Looking for the curated, token-smart **Google Antigravity** plugin (`engineering-craft`)? Read **[ANTIGRAVITY.md](./ANTIGRAVITY.md)** (EN / PT-BR) for 30-second setup instructions. *(Community MIT fork of [mattpocock/skills](https://github.com/mattpocock/skills)).*
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>

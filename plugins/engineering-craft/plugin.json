@@ -1,0 +1,21 @@
+{
+  "name": "engineering-craft",
+  "displayName": "Engineering Craft",
+  "version": "1.0.0",
+  "description": "Curated software engineering skills adapted from Matt Pocock for Google Antigravity: domain-driven grilling with ADRs and glossaries, deep-module architecture reviews, spec synthesis, and Red-Green-Refactor TDD.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "joao050 (adapted from Matt Pocock)",
+    "url": "https://github.com/joao050/skills"
+  },
+  "homepage": "https://github.com/joao050/skills/blob/main/ANTIGRAVITY.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joao050/skills.git"
+  },
+  "suggestedPrompts": [
+    "Run grill-with-docs on my feature plan to sharpen domain terms and edge cases",
+    "Synthesize our discussion into an implementation spec using to-spec",
+    "Scan this codebase for shallow modules using improve-codebase-architecture"
+  ]
+}
