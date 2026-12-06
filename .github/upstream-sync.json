@@ -1,0 +1,25 @@
+{
+  "id": "engineering-craft",
+  "displayName": "Engineering Craft (mattpocock/skills)",
+  "upstreamUrl": "https://github.com/mattpocock/skills.git",
+  "branch": "main",
+  "inactivityDays": 14,
+  "mirroredPaths": {
+    "skills/engineering/codebase-design": "plugins/engineering-craft/skills/codebase-design",
+    "skills/engineering/domain-modeling": "plugins/engineering-craft/skills/domain-modeling",
+    "skills/engineering/grill-with-docs": "plugins/engineering-craft/skills/grill-with-docs",
+    "skills/engineering/improve-codebase-architecture": "plugins/engineering-craft/skills/improve-codebase-architecture",
+    "skills/engineering/tdd": "plugins/engineering-craft/skills/tdd",
+    "skills/engineering/to-spec": "plugins/engineering-craft/skills/to-spec"
+  },
+  "inPlaceModifiedPaths": [
+    "ANTIGRAVITY.md",
+    "README.md",
+    "LICENSE",
+    "plugins/engineering-craft",
+    "scripts/check-frontmatter.mjs"
+  ],
+  "validatorCommands": [
+    "node scripts/check-frontmatter.mjs"
+  ]
+}
