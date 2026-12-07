@@ -47,6 +47,6 @@ Do **not** write refactored code yet. Ask the user: *"Which candidate would you 
 
 Once the user picks a candidate:
 
-1. Walk the decision tree in rounds (constraints, seam placement, what sits behind the interface, which existing tests get replaced by interface-level tests), recommending a default answer for each question.
-2. Read [`../domain-modeling/SKILL.md`](../domain-modeling/SKILL.md) to keep `GLOSSARY.md` updated inline if new module concepts emerge, and offer an ADR only if the user rejects or adopts a hard-to-reverse architectural trade-off.
-3. If multiple radically different interface shapes are worth comparing, read [`../codebase-design/DESIGN-IT-TWICE.md`](../codebase-design/DESIGN-IT-TWICE.md) and compare 2–3 distinct interface designs (inline by default to conserve tokens, or via `invoke_subagent` only if the user asks for deep multi-agent exploration).
+1. **Load domain modeling first:** Read [`../domain-modeling/SKILL.md`](../domain-modeling/SKILL.md) via `read_file` *before* starting the grilling rounds so domain vocabulary, `GLOSSARY.md` updates, and ADR criteria stay active throughout the interview.
+2. **Walk the decision tree in rounds:** Grill through constraints, seam placement, what sits behind the interface, and which existing tests get replaced by interface-level tests — recommending a default answer for each question. Apply `domain-modeling` side effects inline as decisions crystallize (updating `GLOSSARY.md` when new module concepts emerge, and offering an ADR only for hard-to-reverse architectural trade-offs).
+3. **Optional Design-It-Twice:** If multiple radically different interface shapes are worth comparing, read [`../codebase-design/DESIGN-IT-TWICE.md`](../codebase-design/DESIGN-IT-TWICE.md) and compare 2–3 distinct interface designs (inline by default to conserve tokens, or via `invoke_subagent` only if the user asks for deep multi-agent exploration).

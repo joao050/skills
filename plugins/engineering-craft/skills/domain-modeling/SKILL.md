@@ -14,7 +14,7 @@ Actively build and sharpen the project's domain model as design decisions happen
 ## File Structure & Graceful Discovery
 
 1. Check existing workspace layout before creating new directories:
-   - **Multi-context repos:** If `GLOSSARY-MAP.md` exists at the repository root, read it to locate bounded-context glossaries and ADR folders.
+   - **Single vs. multi-context repos:** Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html) (in the DDD sense) with one root `GLOSSARY.md`. If `GLOSSARY-MAP.md` exists at the repository root, read it to locate per-context glossaries and ADR folders.
    - **Existing project docs convention:** If the project already stores architecture documents in `docs/adr/` (or consolidates architecture decisions in an existing file referenced by `PROJECT_MAP.md`), follow that convention cleanly.
    - **Default lazy creation:** Create `GLOSSARY.md` at the repo root only when the first domain term settles, and `docs/adr/` only when an ADR meets all three bar criteria below.
 
