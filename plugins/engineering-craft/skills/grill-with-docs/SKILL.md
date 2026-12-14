@@ -55,4 +55,4 @@ As each round resolves decisions, apply [`../domain-modeling/SKILL.md`](../domai
 
 ## Completion Condition
 
-The session ends when the frontier is empty — every branch of the design tree is resolved and nothing is silently assumed. Summarize the settled design, list any `GLOSSARY.md` or ADR updates made, and wait for explicit user confirmation before writing implementation code or running `to-spec`.
+The session ends when the frontier is empty — every branch of the design tree is resolved, every fact is looked up, and nothing is silently assumed. Summarize the settled design, list any `GLOSSARY.md` or ADR updates made, and wait for explicit user confirmation before writing implementation code or running `to-spec`.

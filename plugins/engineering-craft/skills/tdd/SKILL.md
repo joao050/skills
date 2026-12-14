@@ -33,6 +33,7 @@ A **seam** is the public interface where behavior is observed without reaching i
 
 - **Implementation-coupled tests:** Mocking internal collaborators, calling private helpers, or asserting on internal call counts/DB rows when a public retrieval interface exists.
 - **Tautological tests:** Recomputing expected output using the exact same formula as production code (`assert calc(a, b) == a + b`). Expected values must come from independent concrete literals or worked examples.
+- **Mock drift:** A boundary mock or fake returns, raises, or writes something the real external dependency never would, so tests pass against behavior that doesn't exist. Anchor every boundary mock to an independent source of truth: a recorded response/fixture, the dependency's official docs or types, or a contract test.
 - **Horizontal slicing (bulk test dumps):** Never write 15 failing tests upfront and then dump the entire module at once. Work in **vertical tracer-bullet slices**: 1 failing test -> 1 minimal green implementation -> repeat.
 
 ## Rules of the Loop
